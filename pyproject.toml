@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openpii-vault"
+version = "0.1.0"
+description = "Privacy-first PII tokenization + vaulted reversibility for Spark/Glue + Iceberg data pipelines"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Shobha Sethuraman", email = "shobha.sethuraman@example.com" }]
+keywords = ["pii", "tokenization", "privacy", "spark", "glue", "iceberg", "vault", "kms"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Security :: Cryptography",
+  "Topic :: System :: Distributed Computing",
+]
+
+dependencies = [
+  "pyspark>=3.3.0",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy", "types-PyYAML"]
+docs = ["mkdocs", "mkdocs-material"]
+
+[project.urls]
+Homepage = "https://github.com/<your-gh-user>/openpii-vault"
+Documentation = "https://github.com/<your-gh-user>/openpii-vault#readme"
+Issues = "https://github.com/<your-gh-user>/openpii-vault/issues"
+Source = "https://github.com/<your-gh-user>/openpii-vault"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

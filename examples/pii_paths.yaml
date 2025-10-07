@@ -1,0 +1,3 @@
+pii_paths:
+  - { path: "$.customer.email", type: "email", preserve_domain: true }
+  - { path: "$.customer.phones[*]", type: "phone" }

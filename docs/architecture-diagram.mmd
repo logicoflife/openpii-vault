@@ -1,0 +1,6 @@
+flowchart LR
+A[Landing: CDC JSON] --> B[Tokenizer (Spark/Glue)]
+B --> C[Tokenized Facts (Iceberg)]
+B --> D[(Secure Vault)]
+C --> E[Analytics & ML (PII-free)]
+D --> F[Resolver API / Erasure]

@@ -1,0 +1,4 @@
+- [ ] Tests pass
+- [ ] No secrets committed
+- [ ] Docs updated
+- [ ] If AI-assisted, I reviewed outputs
