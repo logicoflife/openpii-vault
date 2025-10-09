@@ -1,4 +1,4 @@
-#!/Users/shobha/projects/openpii-vault/.venv/bin/python3
+#!/Users/shobha/projects/openpii-vault/.venv/bin/python
 
 #
 # Licensed to the Apache Software Foundation (ASF) under one or more
