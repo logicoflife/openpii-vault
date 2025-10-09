@@ -1,13 +1,38 @@
-name: CI
+name: CI  # 👩‍🔬 Continuous Integration workflow
+
+# 🧩 Trigger: runs on any push or pull request to the repo
 on: [push, pull_request]
+
 jobs:
   test:
+    # 🖥️ The environment where the job runs (latest Ubuntu runner)
     runs-on: ubuntu-latest
+
+    # 🔐 Environment variables available to all steps in this job
+    env:
+      # Base64-encoded dummy secret (32 bytes). Used by legacy HMAC tests.
+      # Replace with your own value for private environments.
+      OPENPII_HMAC_SECRET_B64: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # 1️⃣ Checks out your repository code onto the GitHub Actions runner
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2️⃣ Sets up Python environment (3.10 used in your project)
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - run: pip install -r requirements.txt
-      - run: pip install -e .
-      - run: pytest -q
+
+      # 3️⃣ Install dependencies listed in requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # 4️⃣ Install your project in editable mode (-e .) so tests can import it as a package
+      - name: Install package
+        run: pip install -e .
+
+      # 5️⃣ Run tests quietly (-q = compact output)
+      - name: Run tests
+        run: pytest -q
