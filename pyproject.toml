@@ -9,7 +9,7 @@ description = "Privacy-first PII tokenization + vaulted reversibility for Spark/
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Shobha Sethuraman", email = "shobha.sethuraman@example.com" }]
+authors = [{ name = "Shobha Sethuraman", email = "shobha.sethuraman@gmail.com" }]
 keywords = ["pii", "tokenization", "privacy", "spark", "glue", "iceberg", "vault", "kms"]
 classifiers = [
   "Development Status :: 3 - Alpha",

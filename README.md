@@ -3,10 +3,13 @@
 > **Privacy-first tokenization and vaulting for modern data pipelines.**  
 > OpenPII Vault makes it easy to de-identify, tokenize, and vault PII *at ingestion* — not at the end of your data lifecycle — so analytics, AI, and compliance teams can safely collaborate on secure, privacy-preserving datasets.
 
-[![CI](https://github.com/<your-gh-user>/openpii-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-gh-user>/openpii-vault/actions/workflows/ci.yml)
+[![CI](https://github.com/logicoflife/openpii-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/logicoflife/openpii-vault/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)]()
 [![PyPI](https://img.shields.io/pypi/v/openpii-vault.svg)](https://pypi.org/project/openpii-vault/)
+
+
+**Author:** Shobha Sethuraman ([shobha.sethuraman@gmail.com](mailto:shobha.sethuraman@gmail.com))
 
 ---
 
@@ -143,7 +146,15 @@ If you discover a security issue, please see [`SECURITY.md`](SECURITY.md).
 
 ## 🌐 Links
 
-- [Documentation](https://github.com/<your-gh-user>/openpii-vault#readme)
-- [Issues](https://github.com/<your-gh-user>/openpii-vault/issues)
+- [Documentation](https://github.com/logicoflife/openpii-vault#readme)
+- [Issues](https://github.com/logicoflife/openpii-vault/issues)
 - [PyPI](https://pypi.org/project/openpii-vault/)
 
+## License
+
+Licensed under the Apache License, Version 2.0 (Apache-2.0).
+
+- Copyright (c) 2025 Shobha Sethuraman  
+- SPDX-License-Identifier: Apache-2.0
+
+See the [LICENSE](./LICENSE) file for the full text of the license.
