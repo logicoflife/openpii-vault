@@ -6,6 +6,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/openpii-vault.svg)](https://pypi.org/project/openpii-vault/)
 [![PyPI](https://img.shields.io/pypi/v/openpii-vault.svg)](https://pypi.org/project/openpii-vault/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24864389.svg)](https://doi.org/10.5281/zenodo.24864389)
 
 **Author:** Shobha Sethuraman ([shobha.sethuraman@gmail.com](mailto:shobha.sethuraman@gmail.com))
 
@@ -25,6 +26,27 @@ Instead of keeping sensitive data in its raw form until the end of its lifecycle
 * 🦶 **Lightweight** — pure Python, deployable in ETL or streaming contexts.
 
 > Design-pattern alignment with the **Salt Vault** architecture (see *Legal Notice* below).
+
+---
+
+## Technical report and citation
+
+[OpenPII-Vault: Ingestion-Time Tokenization and Per-Subject Key Revocation for Analytical Data Lakes](https://doi.org/10.5281/zenodo.24864389)
+
+The October 2025 [openpii-vault v0.1.0](https://pypi.org/project/openpii-vault/0.1.0/) release provides tokenization for JSON data pipelines. The technical report describes a related one-way Salt Vault architecture for analytical data lakes. It uses versioned per-subject HMAC keys to derive domain-separated tokens at ingestion. Once recoverable copies of a subject’s keys are destroyed, fresh derivation from that subject’s identity is infeasible under the report’s threat model. Historical rows remain joinable within the same domain and key epoch.
+
+[SSRN submission](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7788201) (submitted, pending review)
+
+```bibtex
+@techreport{sethuraman2026openpiivault,
+  author      = {Sethuraman, Shobha},
+  title       = {{OpenPII-Vault}: Ingestion-Time Tokenization and Per-Subject Key Revocation for Analytical Data Lakes},
+  institution = {Zenodo},
+  year        = {2026},
+  doi         = {10.5281/zenodo.24864389},
+  url         = {https://doi.org/10.5281/zenodo.24864389}
+}
+```
 
 ---
 
